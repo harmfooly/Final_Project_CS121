@@ -1,5 +1,5 @@
 # Final Project Proposal
-Daily Games
+"Minigames"
 Proposal
 Antonio Brunt, CS121
 
@@ -80,6 +80,12 @@ Wordle Lite
 - Wordle Game
 - Admin
 
+
+# Disclaimer:
+```
+This project will use certain concepts not introduced in this class, but rather from CS300 and CS232 as well.
+The concepts being Date-Time, String Builder, and Protected variables.
+```
 
 
 # UML
