@@ -15,7 +15,7 @@ but rather to capture the attention of the user and maintain it.
 The goal of this project is to win an audience, and provide a uniquely fun experience with further room for complexity and expansion. 
 
 ## Overview
-The Daily Games will consist of Worldle-Lite and RNGdle.
+The Daily Games will consist of Wordle-Lite and RNGdle.
 
 RNGdle - a game in which the user rolls for 1-6 digit number, and based on their RNG, receive point-based rewards through custom medals
 The medals are based on unique conditions a roll can meet (e.g consecutive numbers, 4 or less digits, certain numbers being present).
